@@ -36,3 +36,4 @@ Host websites, Personal storage, Local services, Remote access.
 - [2026-06-28] Updated UI components.
 - [2026-07-18] Added unit tests for core functions.
 - [2025-06-18] Minor performance improvement.
+- [2025-06-25] Updated inline comments.
