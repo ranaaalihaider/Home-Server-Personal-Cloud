@@ -40,3 +40,4 @@ Host websites, Personal storage, Local services, Remote access.
 - [2025-06-26] Code cleanup and formatting.
 - [2025-07-02] Minor performance improvement.
 - [2025-07-12] Minor tweak to configuration.
+- [2025-08-02] Updated inline comments.
