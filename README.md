@@ -10,3 +10,4 @@ Host websites, Personal storage, Local services, Remote access.
 - [2025-07-10] Resolved merge conflicts and cleaned up code.
 - [2025-07-21] Added documentation for recent changes.
 - [2025-08-04] Refactored controllers.
+- [2025-08-22] Added unit tests for core functions.
