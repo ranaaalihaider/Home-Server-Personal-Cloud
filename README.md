@@ -42,3 +42,4 @@ Host websites, Personal storage, Local services, Remote access.
 - [2025-07-12] Minor tweak to configuration.
 - [2025-08-02] Updated inline comments.
 - [2025-08-07] Refactored utility code.
+- [2025-08-23] Minor tweak to configuration.
