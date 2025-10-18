@@ -14,3 +14,4 @@ Host websites, Personal storage, Local services, Remote access.
 - [2025-09-02] Optimized database queries.
 - [2025-09-15] Added unit tests for core functions.
 - [2025-09-22] Refactored controllers.
+- [2025-10-18] Updated dependencies.
