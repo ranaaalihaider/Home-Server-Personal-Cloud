@@ -18,3 +18,4 @@ Host websites, Personal storage, Local services, Remote access.
 - [2025-10-20] Resolved merge conflicts and cleaned up code.
 - [2025-11-18] Updated dependencies.
 - [2025-11-19] Updated dependencies.
+- [2025-11-21] Added unit tests for core functions.
