@@ -19,3 +19,4 @@ Host websites, Personal storage, Local services, Remote access.
 - [2025-11-18] Updated dependencies.
 - [2025-11-19] Updated dependencies.
 - [2025-11-21] Added unit tests for core functions.
+- [2025-12-04] Optimized database queries.
