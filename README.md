@@ -55,3 +55,4 @@ Host websites, Personal storage, Local services, Remote access.
 - [2025-11-01] Minor tweak to configuration.
 - [2025-11-21] Removed unused variables.
 - [2025-11-22] Refactored utility code.
+- [2025-12-12] Code cleanup and formatting.
