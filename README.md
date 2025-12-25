@@ -59,3 +59,4 @@ Host websites, Personal storage, Local services, Remote access.
 - [2025-12-12] Typo fix in documentation.
 - [2025-12-15] Updated inline comments.
 - [2025-12-19] Updated inline comments.
+- [2025-12-25] Minor tweak to configuration.
