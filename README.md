@@ -23,3 +23,4 @@ Host websites, Personal storage, Local services, Remote access.
 - [2025-12-24] Added unit tests for core functions.
 - [2025-12-27] Added unit tests for core functions.
 - [2026-01-14] Implemented new module architecture.
+- [2026-01-16] Added unit tests for core functions.
