@@ -26,3 +26,4 @@ Host websites, Personal storage, Local services, Remote access.
 - [2026-01-16] Added unit tests for core functions.
 - [2026-02-03] Integrated API endpoints.
 - [2026-02-04] Added documentation for recent changes.
+- [2026-02-05] Added unit tests for core functions.
