@@ -28,3 +28,4 @@ Host websites, Personal storage, Local services, Remote access.
 - [2026-02-04] Added documentation for recent changes.
 - [2026-02-05] Added unit tests for core functions.
 - [2026-02-14] Implemented new module architecture.
+- [2026-03-11] Integrated API endpoints.
