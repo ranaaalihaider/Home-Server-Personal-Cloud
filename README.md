@@ -73,3 +73,4 @@ Host websites, Personal storage, Local services, Remote access.
 - [2026-03-29] Adjusted logic flow.
 - [2026-03-29] Minor performance improvement.
 - [2026-04-06] Updated inline comments.
+- [2026-04-06] Typo fix in documentation.
